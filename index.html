@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RAVVIYA</title>
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:poppins;}
+body{
+  background:url("1768293647722.jpg") no-repeat center fixed;
+  background-size:cover;
+  min-height:100vh;
+}
+
+/* -------- Search Bar -------- */
+.nav{
+  width:100%;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+}
+.nav input{
+  width:55%;
+  padding:12px 20px;
+  border-radius:30px;
+  border:2px solid gold;
+  font-size:18px;
+  outline:none;
+}
+
+/* -------- Collection Bar -------- */
+.collection{
+  margin-top:10px;
+  padding:15px;
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+}
+.collection-item{
+  min-width:160px;
+  background:#ffffffdd;
+  padding:15px;
+  border-radius:20px;
+  text-align:center;
+  font-weight:700;
+  backdrop-filter:blur(6px);
+}
+
+/* -------- BIG PREMIUM FRAME (Updated Size) -------- */
+.big-frame{
+  width:60%;           /* 30% कम */
+  height:420px;        /* 30% ज्यादा */
+  margin:20px auto;
+  background:#ffffffdd;
+  border-radius:35px;
+  overflow:hidden;
+  position:relative;
+  box-shadow:0 0 30px rgba(0,0,0,.5);
+}
+
+.big-scroll{
+  display:flex;
+  height:100%;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+}
+.big-card{
+  min-width:100%;
+  text-align:center;
+}
+.big-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+
+/* -------- SECTIONS -------- */
+.section-title{
+  text-align:center;
+  color:white;
+  margin-top:10px;
+  font-size:28px;
+  font-weight:800;
+  text-shadow:2px 2px 10px black;
+}
+
+.section-box{
+  margin-top:10px;
+  padding:20px;
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+}
+
+.card{
+  min-width:220px;
+  background:#ffffffdd;
+  border-radius:20px;
+  padding:15px;
+  text-align:center;
+}
+.card img{
+  width:170px;
+  height:170px;
+  border-radius:15px;
+  object-fit:cover;
+}
+
+/* -------- BOTTOM MENU -------- */
+.menu{
+  position:fixed;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:15px;
+}
+.menu button{
+  padding:10px 20px;
+  border-radius:25px;
+  border:none;
+  background:#000000b0;
+  color:white;
+  font-size:16px;
+}
+.menu button:hover{
+  background:gold;
+  color:black;
+}
+
+/* -------- RESPONSIVE SAME LOOK -------- */
+@media (max-width:900px){
+
+.nav input{
+  width:80%;
+}
+
+.big-frame{
+  width:90%;
+  height:450px;
+}
+
+.card{
+  min-width:200px;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SEARCH -->
+<div class="nav">
+<input type="text" placeholder="Search Products...">
+</div>
+
+<!-- COLLECTION BAR -->
+<div class="collection">
+  <div class="collection-item">RAVVIYA COLLECTION</div>
+  <div class="collection-item">Premium Makeup</div>
+  <div class="collection-item">Luxury Jewellery</div>
+  <div class="collection-item">Branded Beauty</div>
+  <div class="collection-item">Trending Fashion</div>
+</div>
+
+<!-- BIG FRAME -->
+<div class="big-frame">
+  <div class="big-scroll">
+
+    <div class="big-card"><img src="https://i.ibb.co/7G8sV5X/lipstick.jpg"></div>
+    <div class="big-card"><img src="https://i.ibb.co/fM4H3Rn/serum.jpg"></div>
+    <div class="big-card"><img src="https://i.ibb.co/3C8JmFT/ring.jpg"></div>
+    <div class="big-card"><img src="https://i.ibb.co/3fhj9Kf/necklace.jpg"></div>
+    <div class="big-card"><img src="https://i.ibb.co/7G8sV5X/lipstick.jpg"></div>
+
+  </div>
+</div>
+
+
+<!-- PREMIUM PRODUCTS (8 ITEMS) -->
+<h2 class="section-title">Premium Products</h2>
+<div class="section-box">
+
+  <div class="card"><img src="https://i.ibb.co/7G8sV5X/lipstick.jpg"><h3>Lipstick</h3></div>
+  <div class="card"><img src="https://i.ibb.co/fM4H3Rn/serum.jpg"><h3>Face Serum</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3C8JmFT/ring.jpg"><h3>Diamond Ring</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3fhj9Kf/necklace.jpg"><h3>Necklace</h3></div>
+
+  <div class="card"><img src="https://i.ibb.co/7G8sV5X/lipstick.jpg"><h3>Makeup</h3></div>
+  <div class="card"><img src="https://i.ibb.co/fM4H3Rn/serum.jpg"><h3>Beauty Serum</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3C8JmFT/ring.jpg"><h3>Ring</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3fhj9Kf/necklace.jpg"><h3>Jewellery</h3></div>
+
+</div>
+
+
+<!-- MORE PRODUCTS (8 ITEMS) -->
+<h2 class="section-title">More Products</h2>
+<div class="section-box">
+
+  <div class="card"><img src="https://i.ibb.co/7G8sV5X/lipstick.jpg"><h3>Product</h3></div>
+  <div class="card"><img src="https://i.ibb.co/fM4H3Rn/serum.jpg"><h3>Product</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3C8JmFT/ring.jpg"><h3>Product</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3fhj9Kf/necklace.jpg"><h3>Product</h3></div>
+
+  <div class="card"><img src="https://i.ibb.co/7G8sV5X/lipstick.jpg"><h3>Product</h3></div>
+  <div class="card"><img src="https://i.ibb.co/fM4H3Rn/serum.jpg"><h3>Product</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3C8JmFT/ring.jpg"><h3>Product</h3></div>
+  <div class="card"><img src="https://i.ibb.co/3fhj9Kf/necklace.jpg"><h3>Product</h3></div>
+
+</div>
+
+
+<!-- STATIC BOTTOM MENU -->
+<div class="menu">
+<button>Home</button>
+<button>Orders</button>
+<button>Cart</button>
+<button>Account</button>
+</div>
+
+</body>
+</html>
